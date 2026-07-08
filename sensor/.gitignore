@@ -1,0 +1,12 @@
+build/
+sdkconfig
+sdkconfig.old
+*.pyc
+__pycache__/
+*.log
+.vscode/
+*.swp
+*.swo
+*~
+.vs/
+*.tmp

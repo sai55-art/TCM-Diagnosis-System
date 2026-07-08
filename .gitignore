@@ -1,0 +1,63 @@
+# === ESP-IDF 构建产物 ===
+build/
+sdkconfig
+sdkconfig.old
+*.pyc
+__pycache__/
+dependencies.lock
+*.ninja_deps
+*.ninja_log
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+flash_args
+flash_args.in
+flasher_args.json
+ldgen_libraries
+ldgen_libraries.in
+project_description.json
+.bin_timestamp
+config.env
+kconfigs.in
+kconfigs_projbuild.in
+x509_crt_bundle.S
+*.bin
+*.elf
+*.map
+
+# === Python ===
+*.egg-info/
+dist/
+.venv/
+venv/
+env/
+*.db
+
+# === 环境变量（包含敏感信息） ===
+.env
+!.env.example
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === Claude Code 本地配置 ===
+.claude/
+
+# === WorkBuddy ===
+.workbuddy/
+
+# === 日志 ===
+*.log
+log/
+logs/
+
+# === 系统文件 ===
+.DS_Store
+Thumbs.db
+.vs/
+*.tmp

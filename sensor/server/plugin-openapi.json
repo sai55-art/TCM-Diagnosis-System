@@ -1,0 +1,45 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "ESP32 健康监测",
+    "description": "读取 ESP32-S3 健康传感器数据，返回自然语言摘要",
+    "version": "1.0.0"
+  },
+  "servers": [
+    { "url": "https://你的域名/api" }
+  ],
+  "paths": {
+    "/latest": {
+      "get": {
+        "summary": "获取健康摘要",
+        "description": "返回自然语言健康摘要，包含心率、血氧、体温、空气质量等信息",
+        "operationId": "getHealthSummary",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "健康摘要文本",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/HealthSummary" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HealthSummary": {
+        "type": "object",
+        "required": ["summary"],
+        "properties": {
+          "summary": {
+            "type": "string",
+            "description": "自然语言健康摘要，如：心率85BPM，血氧98%，体温36.5°C，空气质量正常。"
+          }
+        }
+      }
+    }
+  }
+}
